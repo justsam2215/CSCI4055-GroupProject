@@ -14,7 +14,7 @@ The application is being developed by a group of three students.
 - Eclipse IDE
 - Eclipse WindowBuilder
 - Git and GitHub
-- MySQL and JDBC (planned database integration)
+- MySQL and JDBC
 
 ## Group Responsibilities
 
@@ -39,13 +39,15 @@ Responsible for establishing the database connection and implementing the fill()
 
 ## How to Run the Current GUI
 
-1. Open the project in Eclipse IDE.
+1. Import the repository into Eclipse as an existing project. Eclipse loads the tracked MySQL JDBC driver from `.classpath`.
 2. Open EmployeeSearchFrame.java.
 3. Run it as a Java Application.
-4. Enter a database name and click Fill to load department and project names.
+4. Enter `company` and click Fill to load department and project names. The default login is `root` with an empty password.
 5. Select departments or projects.
 6. Click Search to display matching employee results.
 7. Click Clear to remove results and reset selections.
+
+Set both `DB_USER` and `DB_PASS` before starting the program when using the team's `projuser` login.
 
 ## Current Project Status
 
