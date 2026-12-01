@@ -53,19 +53,20 @@ Built from the Swing template provided by Professor Lon Smith.
    ```
 3. Load the data into each database:
    `mysql -u projuser -p company < buildCOMPANYdb.sql` (repeat for `company2`).
-4. Set your credentials (never commit them):
+4. The default login is `root` with an empty password. To use the team's `projuser` account instead,
+   set both overrides (never commit them):
    ```
+   export DB_USER='projuser'
    export DB_PASS='your_password'
-   export DB_USER='projuser'    # optional; projuser is the default
    ```
-   To use a different MySQL account (for example `root`), set `DB_USER` and `DB_PASS` to that account's values.
 5. Compile and run:
    ```
    javac -cp "lib/mysql-connector-j-8.4.0.jar" *.java
    java -cp ".:lib/mysql-connector-j-8.4.0.jar" EmployeeSearchFrame
    ```
-   In Eclipse: add `lib/mysql-connector-j-8.4.0.jar` to the build path, set `DB_USER` and `DB_PASS`
-   under Run Configurations > Environment, and run `EmployeeSearchFrame`.
+   In Eclipse: import the repository as an existing project. `.classpath` automatically adds
+   `lib/mysql-connector-j-8.4.0.jar`. Set `DB_USER` and `DB_PASS` under Run Configurations >
+   Environment only when using a login other than the default, then run `EmployeeSearchFrame`.
 
 ## How to Use
 1. Enter a database name (for example `company`) and click **Fill**.
